@@ -1,0 +1,6 @@
+{
+  "name": "Cardiac Drug EKG Simulator",
+  "description": "An interactive clinical simulation of a single-lead EKG responding to gradual changes in drug concentrations and receptor states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
